@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Step Progress Bar — With Bonus Features</title>
+ <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+<body data-theme="vivid">
+  <div class="stage">
+    <div class="topbar">
+      <div class="controls-row">
+        <div class="settings">
+          <label style="font-size:13px;color:#08331e">Theme:</label>
+          <select id="themeSelect" aria-label="Theme selector">
+            <option value="vivid">Vivid</option>
+            <option value="sunset">Sunset</option>
+            <option value="ocean">Ocean</option>
+          </select>
+        </div>
+        <div class="settings">
+          <label style="font-size:13px;color:#08331e">Auto:</label>
+          <input id="autoCheck" type="checkbox" aria-label="Auto progress" />
+          <label style="font-size:13px;color:#08331e;margin-left:6px">Speed (ms)</label>
+          <input id="autoSpeed" type="number" value="1200" min="300" step="100" style="width:80px;margin-left:6px" />
+        </div>
+      </div>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress" id="progress">
+        <div class="line" aria-hidden="true"></div>
+        <div class="fill" id="fill"></div>
+        <div class="steps" id="steps"></div>
+      </div>
+
+      <div class="controls">
+        <button id="prev" class="btn prev" disabled title="Previous">←</button>
+        <button id="next" class="btn next" title="Next">→</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
